@@ -94,7 +94,7 @@ export function Experience() {
                           <h4 className="text-lg font-medium text-white">
                             {role.title}
                           </h4>
-                          <span className="text-sm text-accent font-medium">
+                          <span className="text-sm text-accent font-medium whitespace-nowrap">
                             {role.period}
                           </span>
                         </div>
