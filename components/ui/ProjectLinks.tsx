@@ -36,7 +36,7 @@ interface ProjectLinksProps {
 export function ProjectLinks({ links }: ProjectLinksProps) {
   if (links.length === 0) {
     return (
-      <p className="flex items-center justify-center gap-2 h-[38px] text-sm text-text-secondary">
+      <p className="flex items-center gap-2 h-[38px] text-sm text-text-secondary">
         <svg
           className="w-4 h-4"
           fill="none"
