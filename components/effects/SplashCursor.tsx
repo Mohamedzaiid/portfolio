@@ -98,8 +98,10 @@ export default function SplashCursor({
       TRANSPARENT,
     };
 
-    const { gl, ext } = getWebGLContext(canvas);
-    if (!gl || !ext) return;
+    const context = getWebGLContext(canvas);
+    if (!context) return;
+
+    const { gl, ext } = context;
 
     if (!ext.supportLinearFiltering) {
       config.DYE_RESOLUTION = 256;
@@ -128,9 +130,8 @@ export default function SplashCursor({
           )) as WebGL2RenderingContext | null;
       }
 
-      if (!gl) {
-        throw new Error("Unable to initialize WebGL.");
-      }
+      // The effect is decorative, so browsers without WebGL render the page without it
+      if (!gl) return null;
 
       const isWebGL2 = "drawBuffers" in gl;
 
