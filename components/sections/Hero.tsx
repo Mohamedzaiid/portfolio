@@ -45,15 +45,6 @@ export function Hero() {
         },
   };
 
-  // Text options for typewriter
-  const typewriterTexts = [
-    "Full-Stack Developer",
-    "React & Next.js Expert",
-    "Node.js Specialist",
-    "Backend Developer",
-    "Frontend Developer",
-  ];
-
   return (
     <section
       id="hero"
@@ -118,7 +109,7 @@ export function Hero() {
         >
           <div className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-medium tracking-tight">
             <ProTextType
-              texts={typewriterTexts}
+              texts={heroContent.roles}
               typingSpeed={60}
               deletingSpeed={35}
               pauseDuration={2000}

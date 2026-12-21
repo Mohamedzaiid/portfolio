@@ -11,7 +11,7 @@ import { pillars } from "@/data/content";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 
 const icons = {
-  frontend: (
+  ai: (
     <svg
       className="w-8 h-8"
       fill="none"
@@ -22,7 +22,7 @@ const icons = {
         strokeLinecap="round"
         strokeLinejoin="round"
         strokeWidth={1.5}
-        d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+        d="M9 3v2m6-2v2M9 19v2m6-2v2M3 9h2m-2 6h2m14-6h2m-2 6h2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"
       />
     </svg>
   ),
@@ -70,8 +70,7 @@ export function Pillars() {
         <div className="text-center mb-16">
           <SectionTitle>What I Do</SectionTitle>
           <SectionSubtitle className="mx-auto">
-            Specialized in building modern web applications from concept to
-            deployment
+            AI systems and complete products, from architecture to production
           </SectionSubtitle>
         </div>
 

@@ -2,107 +2,17 @@
 
 import { motion } from "framer-motion";
 import { LogoLoop, LogoItem } from "@/components/ui/LogoLoop";
+import { techStack } from "@/data/content";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 
-// Technology icons as SVG nodes for better quality
-const techLogos: LogoItem[] = [
-  {
-    node: (
-      <span className="text-white/70 font-semibold text-lg tracking-wide">
-        React
-      </span>
-    ),
-    title: "React",
-  },
-  {
-    node: (
-      <span className="text-white/70 font-semibold text-lg tracking-wide">
-        Next.js
-      </span>
-    ),
-    title: "Next.js",
-  },
-  {
-    node: (
-      <span className="text-white/70 font-semibold text-lg tracking-wide">
-        TypeScript
-      </span>
-    ),
-    title: "TypeScript",
-  },
-  {
-    node: (
-      <span className="text-white/70 font-semibold text-lg tracking-wide">
-        Node.js
-      </span>
-    ),
-    title: "Node.js",
-  },
-  {
-    node: (
-      <span className="text-white/70 font-semibold text-lg tracking-wide">
-        Express
-      </span>
-    ),
-    title: "Express",
-  },
-  {
-    node: (
-      <span className="text-white/70 font-semibold text-lg tracking-wide">
-        MongoDB
-      </span>
-    ),
-    title: "MongoDB",
-  },
-  {
-    node: (
-      <span className="text-white/70 font-semibold text-lg tracking-wide">
-        PostgreSQL
-      </span>
-    ),
-    title: "PostgreSQL",
-  },
-  {
-    node: (
-      <span className="text-white/70 font-semibold text-lg tracking-wide">
-        Tailwind
-      </span>
-    ),
-    title: "Tailwind CSS",
-  },
-  {
-    node: (
-      <span className="text-white/70 font-semibold text-lg tracking-wide">
-        Docker
-      </span>
-    ),
-    title: "Docker",
-  },
-  {
-    node: (
-      <span className="text-white/70 font-semibold text-lg tracking-wide">
-        AWS
-      </span>
-    ),
-    title: "AWS",
-  },
-  {
-    node: (
-      <span className="text-white/70 font-semibold text-lg tracking-wide">
-        GraphQL
-      </span>
-    ),
-    title: "GraphQL",
-  },
-  {
-    node: (
-      <span className="text-white/70 font-semibold text-lg tracking-wide">
-        Redis
-      </span>
-    ),
-    title: "Redis",
-  },
-];
+const techLogos: LogoItem[] = techStack.map((name) => ({
+  node: (
+    <span className="text-white/70 font-semibold text-lg tracking-wide">
+      {name}
+    </span>
+  ),
+  title: name,
+}));
 
 export function TechStack() {
   const reducedMotion = useReducedMotion();
