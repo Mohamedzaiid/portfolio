@@ -51,7 +51,10 @@ npm start
 All portfolio content is securely managed in `data/content.ts`. You can easily update:
 
 - **Personal Info**: `personalInfo` object
-- **Projects**: `projects` array
+- **SEO Metadata**: `siteMetadata` object
+- **Hero Roles**: `heroContent.roles` array
+- **Tech Stack**: `techStack` array
+- **Projects**: `projects` array (an empty `links` list shows the project as a private codebase)
 - **Skills**: `skills` object categories
 - **Experience**: `experience` array
 - **Education**: `education` object
