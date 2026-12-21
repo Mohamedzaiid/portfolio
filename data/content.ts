@@ -2,7 +2,7 @@
 
 export const personalInfo = {
   name: "MOHAMED ZAID",
-  title: "Full-Stack Developer",
+  title: "AI Engineer",
   location: "Istanbul, Turkey",
   phone: "+905347890481",
   email: "mohamedzaid.officiall@gmail.com",
@@ -11,64 +11,125 @@ export const personalInfo = {
   resumePath: "/MOHAMED_ZAID_CV.pdf",
 };
 
-export const heroContent = {
-  headline: "MOHAMED ZAID — Full‑Stack Developer",
-  subheadline:
-    "Building scalable, high‑performance web applications with React/Next.js and Node/Express—clean architecture, secure APIs, and polished UI.",
-  primaryCta: "View Projects",
-  secondaryCta: "Download Resume",
-  tertiaryCta: "Contact",
+export const siteMetadata = {
+  title: "Mohamed Zaid | AI Engineer & Full-Stack Engineer",
+  description:
+    "AI Engineer and Full-Stack Engineer building autonomous AI agents and complete products with Python, LangGraph, Temporal, Next.js and Node.js.",
+  socialDescription:
+    "Autonomous AI agents, LLM systems and full-stack products, engineered end to end.",
+  keywords: [
+    "AI Engineer",
+    "Software Engineer",
+    "Full-Stack Engineer",
+    "AI Agents",
+    "LLM",
+    "LangGraph",
+    "RAG",
+    "Python",
+    "Next.js",
+    "Node.js",
+    "Mohamed Zaid",
+  ],
 };
 
+export const heroContent = {
+  roles: [
+    "AI Engineer",
+    "Full-Stack Engineer",
+    "Software Engineer",
+    "AI Agents & LLMs",
+  ],
+  subheadline:
+    "I engineer autonomous AI agents and the full products around them: LLM orchestration, backend, frontend and cloud, from architecture to production.",
+};
+
+export const techStack = [
+  "Python",
+  "LangGraph",
+  "Temporal",
+  "FastAPI",
+  "MLflow",
+  "MLX",
+  "TypeScript",
+  "Next.js",
+  "React",
+  "Node.js",
+  "Express",
+  "MongoDB",
+  "MySQL",
+  "Redis",
+  "Docker",
+  "AWS",
+  "Tailwind CSS",
+];
+
 export const highlights = [
-  { value: "1+", label: "Years Experience" },
-  { value: "7+", label: "Projects Built" },
-  { value: "10+", label: "Technologies" },
+  { value: "3+", label: "Years Experience" },
+  { value: "8", label: "Projects Built" },
+  { value: "20+", label: "Technologies" },
   { value: "3", label: "Languages Spoken" },
 ];
 
 export const pillars = [
   {
-    icon: "frontend",
-    title: "Frontend Development",
+    icon: "ai",
+    title: "AI Engineering",
     description:
-      "Crafting responsive, intuitive UIs with React, Next.js, and modern CSS—pixel-perfect, accessible, and performant.",
+      "Autonomous agents that plan, use tools and finish the task, with LangGraph, Temporal, RAG, evaluation and human approval built in.",
   },
   {
     icon: "backend",
-    title: "Backend Development",
+    title: "Backend Engineering",
     description:
-      "Building robust APIs and server logic with Node.js, Express, and Django—secure authentication, efficient data handling.",
+      "Secure APIs and services in Python and Node.js with FastAPI and Express, backed by MongoDB and MySQL, running on Docker and AWS.",
   },
   {
     icon: "fullstack",
-    title: "Full-Stack Solutions",
+    title: "Full-Stack Products",
     description:
-      "End-to-end application architecture—from database design to deployment, containerization, and CI/CD pipelines.",
+      "Complete products in React, Next.js and TypeScript, taken from the first architecture decision to a polished, responsive interface.",
   },
 ];
 
 export const skills = {
-  Frontend: [
-    "React.js",
-    "Next.js",
-    "Redux",
-    "JavaScript (ES6+)",
-    "TypeScript",
-    "HTML5",
-    "CSS3",
-    "Tailwind CSS",
-    "Responsive Design",
-    "Pug",
+  "AI & LLMs": [
+    "LangGraph",
+    "Temporal",
+    "LLM Tool Calling",
+    "RAG",
+    "Embeddings",
+    "Multi-Agent Systems",
+    "LLM Evaluation",
+    "MLflow",
+    "Prompt Injection Defense",
+    "Browser Automation",
+    "MLX",
+    "Llama 3.2",
   ],
   Backend: [
+    "Python",
+    "FastAPI",
     "Node.js",
     "Express.js",
     "Django",
     "RESTful APIs",
-    "API Testing",
     "Authentication & Authorization",
     "MVC Architecture",
+    "OOP",
+    "Data Structures & Algorithms",
+    "API Testing",
+  ],
+  Frontend: [
+    "React.js",
+    "Next.js",
+    "TypeScript",
+    "JavaScript (ES6+)",
+    "Redux",
+    "Tailwind CSS",
+    "Svelte",
+    "HTML5",
+    "CSS3",
+    "Responsive Design",
   ],
   Databases: [
     "MongoDB",
@@ -79,40 +140,107 @@ export const skills = {
   ],
   "DevOps & Tools": [
     "Docker",
-    "Containerization",
+    "AWS",
+    "CI/CD",
     "Git",
     "GitHub",
-    "Version Control",
-    "CI/CD Integration",
+    "Stripe",
     "Shopify API Integration",
   ],
-  Programming: ["Python", "Data Structures & Algorithms", "OOP"],
   Languages: ["Arabic (Native)", "English (Fluent)", "Turkish (Intermediate)"],
 };
 
-export const experience = [
+export interface ExperienceRole {
+  title: string;
+  period: string;
+  bullets: string[];
+}
+
+export interface ExperienceEntry {
+  organization: string;
+  detail: string;
+  roles: ExperienceRole[];
+}
+
+export const experience: ExperienceEntry[] = [
   {
-    company: "Rooteplus",
-    location: "Istanbul, Turkey",
+    organization: "Autonomous AI Agent",
+    detail: "Founder, self-employed",
     roles: [
       {
-        title: "Full Stack Developer",
-        period: "Aug 2024 — Sep 2024",
+        title: "AI Engineer",
+        period: "Sep 2026 — Present",
         bullets: [
-          "Collaborate with senior engineers on complex projects",
-          "Maintain documentation and ensure high-quality delivery through testing/debugging",
-          "Develop responsive web apps with modern frameworks; focus on intuitive UI + efficient algorithms",
+          "Architected an agent that plans, uses tools, drives a browser and finishes real work for people through chat",
+          "Built it in Python with LangGraph and Temporal, so long tasks survive crashes and continue exactly where they stopped",
+          "Gave the LLM real hands: tool calling, PDF and Excel handling, and browser automation for websites that have no API",
+          "Engineered safety into every step: user approval before any final action, retries designed to never repeat a completed one, and protection against prompt injection",
+          "Built LLM evaluation and tracing with MLflow to measure quality and catch mistakes before release",
+          "Built a separate RAG project (embeddings and retrieval), so answers come from real documents instead of guesses",
         ],
       },
+    ],
+  },
+  {
+    organization: "AI-Powered Invoicing Platform",
+    detail: "Co-founded company",
+    roles: [
       {
-        title: "Trainee Software Engineer",
-        period: "Jul 2024 — Aug 2024",
+        title: "Full-Stack Engineer & Co-Founder",
+        period: "Jan 2025 — Present",
         bullets: [
-          "Improve system performance by optimizing code and troubleshooting issues",
-          "Participate in code reviews and give constructive feedback",
-          "Design/implement scalable systems for data extraction/analysis",
-          "Debugging + scripting automation; analyze source code to identify issues",
-          "Collaborate with design and senior engineers to build customized products",
+          "Lead engineering end to end: product, architecture, backend, frontend and cloud",
+          "Designed the AI agent at the heart of the product: one plain sentence in, a complete invoice draft out",
+          "Built the full web app in React, Next.js and TypeScript: dashboard, invoices, customers and onboarding",
+          "Engineered the backend in Node.js and Python (FastAPI) with MongoDB and MySQL, using Docker and AWS",
+          "Built human approval into the flow, so the AI does the work and the user always has the final say",
+          "Set the roadmap, lead a frontend developer and turn real needs into shipped features",
+        ],
+      },
+    ],
+  },
+  {
+    organization: "AI-Powered Travel Ecosystem",
+    detail: "Independent platform, self-employed",
+    roles: [
+      {
+        title: "Full-Stack AI Engineer",
+        period: "Jan 2024 — May 2025",
+        bullets: [
+          "Built an AI travel assistant on a multi-agent FastAPI backend, with specialised personas for cultural guidance and safety-risk advice",
+          "Ran Llama 3.2 3B on-device on Apple Silicon with MLX and 4-bit quantization, cutting latency and keeping user data private",
+          "Put an AI travel concierge inside chat and search to help travellers find the right tour or shape a custom trip",
+          "Engineered the Node.js, Express and MongoDB API behind tours, bookings, reviews and users, with JWT auth and role-based access",
+          "Built the full Next.js frontend with interactive maps, user accounts and an admin dashboard with analytics",
+          "Integrated Stripe payments end to end, from checkout to webhook-confirmed bookings",
+        ],
+      },
+    ],
+  },
+  {
+    organization: "Rooteplus",
+    detail: "Istanbul, Turkey",
+    roles: [
+      {
+        title: "Full-Stack Engineer (Internship)",
+        period: "Jul 2024 — Sep 2024",
+        bullets: [
+          "Developed responsive web apps with modern frameworks alongside senior engineers",
+          "Improved performance by optimizing code and troubleshooting issues",
+          "Took part in code reviews, testing, debugging and documentation",
+        ],
+      },
+    ],
+  },
+  {
+    organization: "Freelance",
+    detail: "Self-employed and on Fiverr",
+    roles: [
+      {
+        title: "Software Engineer",
+        period: "Nov 2023 — Present",
+        bullets: [
+          "Independent software engineering for clients, including through Fiverr since March 2024",
         ],
       },
     ],
@@ -130,6 +258,12 @@ export const education = {
   ],
 };
 
+export interface ProjectLink {
+  label: string;
+  href: string;
+  kind: "code" | "demo";
+}
+
 export interface Project {
   id: string;
   title: string;
@@ -137,164 +271,176 @@ export interface Project {
   value: string;
   features: string[];
   stack: string[];
-  github: string;
-  live: string | null;
-  caseStudy: boolean;
+  /** Public links only. An empty list marks the project's code as private. */
+  links: ProjectLink[];
   featured: boolean;
 }
 
 export const projects: Project[] = [
   {
-    id: "natours-backend",
-    title: "Natours (Backend)",
-    type: "Side Project",
+    id: "autonomous-ai-agent",
+    title: "Autonomous AI Agent",
+    type: "AI Agent",
     value:
-      "Production-ready REST API for travel/tours app with security and optional AI services.",
+      "An agent that gets real work done through chat: it plans, uses tools, drives a browser and finishes the task.",
     features: [
-      "Filtering, pagination, aggregation for tours/users/reviews",
-      "JWT auth + role-based access (admin vs users)",
-      "File/image uploads; rate limiting; input sanitization; CORS",
-      "AI: semantic search, personalized recommendations, itinerary generation",
+      "Crash-safe long tasks that continue exactly where they stopped",
+      "Tool calling, PDF and Excel handling, and browser automation",
+      "Human approval, prompt-injection protection and LLM evaluation",
     ],
-    stack: [
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "Mongoose",
-      "JavaScript (ES6+)",
-      "Pug",
-      "Docker",
-      "REST APIs",
-      "FastAPI",
-      "Python",
-    ],
-    github: "https://github.com/Mohamedzaiid",
-    live: null,
-    caseStudy: true,
+    stack: ["Python", "LangGraph", "Temporal", "MLflow", "LLM Tool Calling"],
+    links: [],
     featured: true,
   },
   {
-    id: "natours-frontend",
-    title: "Natours (Frontend)",
-    type: "Side Project",
-    value: "Modern responsive UI connected to the Natours backend API.",
+    id: "ai-invoicing-platform",
+    title: "AI-Powered Invoicing Platform",
+    type: "AI Product",
+    value:
+      "A co-founded product where one plain sentence becomes a complete invoice draft, ready for the user's approval.",
     features: [
-      "Login/signup connected to backend API",
-      "Dynamic pages for tours/reviews/booking summaries",
-      "Responsive UI with animations; AI assistant bot integrated via API",
+      "AI agent at the core, with the final say always left to the user",
+      "Full web app: dashboard, invoices, customers and onboarding",
+      "Responsive interface with light and dark modes",
+    ],
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Python",
+      "FastAPI",
+      "Node.js",
+      "MongoDB",
+      "MySQL",
+      "Docker",
+      "AWS",
+    ],
+    links: [],
+    featured: true,
+  },
+  {
+    id: "ai-travel-ecosystem",
+    title: "AI-Powered Travel Ecosystem",
+    type: "Full-Stack AI",
+    value:
+      "A travel platform where people discover tours, plan trips with an AI concierge, book and pay.",
+    features: [
+      "AI concierge in chat and search that helps shape a custom trip",
+      "Stripe bookings, interactive maps and an admin dashboard",
+      "JWT auth, role-based access, rate limiting and input protection",
     ],
     stack: [
       "Next.js",
       "React",
-      "JavaScript",
-      "HTML5",
-      "Tailwind CSS",
-      "REST API Integration",
-    ],
-    github: "https://github.com/Mohamedzaiid",
-    live: null,
-    caseStudy: true,
-    featured: true,
-  },
-  {
-    id: "code-generator-backend",
-    title: "Code-Generator-AI (Backend)",
-    type: "Side Project",
-    value:
-      "Node.js API that accepts prompts and returns AI-generated code to clients.",
-    features: [
-      "REST endpoints for prompt submission and code generation",
-      "AI service integration (e.g., OpenAI-like API)",
-      "Error handling, async processing, response formatting",
-    ],
-    stack: [
       "Node.js",
       "Express.js",
-      "JavaScript",
-      "REST APIs",
-      "GitHub API",
-      "AI integration",
+      "MongoDB",
+      "OpenAI SDK",
+      "Stripe",
+      "React-Leaflet",
+      "Tailwind CSS",
     ],
-    github: "https://github.com/Mohamedzaiid",
-    live: null,
-    caseStudy: true,
+    links: [
+      {
+        label: "Backend",
+        href: "https://github.com/Mohamedzaiid/ai-travel-ecosystem-backend",
+        kind: "code",
+      },
+      {
+        label: "Frontend",
+        href: "https://github.com/Mohamedzaiid/ai-travel-ecosystem-frontend",
+        kind: "code",
+      },
+    ],
     featured: true,
   },
   {
-    id: "code-generator-frontend",
-    title: "Code-Generator-AI (Frontend)",
-    type: "Side Project",
-    value: "Frontend workflow for code generation with code rendering UX.",
+    id: "code-generator-ai",
+    title: "Code Generator AI",
+    type: "AI Tool",
+    value:
+      "A chat app that turns a prompt into clean, formatted code with a short explanation.",
     features: [
-      "Prompt input + dynamic rendering of code snippets",
-      "Syntax highlighting + copy-to-clipboard",
-      "Responsive layout for multiple screen sizes",
+      "LLM backend with prompt validation and clear error handling",
+      "Chat interface with formatted code blocks and copy to clipboard",
+      "Separate Express API and Svelte frontend",
     ],
-    stack: ["Svelte", "JavaScript", "CSS", "REST APIs", "GitHub"],
-    github: "https://github.com/Mohamedzaiid",
-    live: null,
-    caseStudy: true,
+    stack: ["Svelte", "Node.js", "Express.js", "OpenAI SDK", "Tailwind CSS"],
+    links: [
+      {
+        label: "Backend",
+        href: "https://github.com/Mohamedzaiid/code-generator-ai",
+        kind: "code",
+      },
+      {
+        label: "Frontend",
+        href: "https://github.com/Mohamedzaiid/code-generator-ai-frontend",
+        kind: "code",
+      },
+    ],
     featured: true,
   },
   {
     id: "react-food-app",
-    title: "ReactFoodApp",
+    title: "React Food App",
     type: "Full-Stack",
-    value: "Full-stack food ordering app (browse, cart, order, track).",
+    value: "A food ordering app, from browsing the menu to placing the order.",
     features: [
-      "Menu browsing/filtering + cart management",
-      "Backend CRUD, order handling, user authentication",
-      "Redux state management + responsive UI",
+      "Menu, cart and checkout with validated customer details",
+      "Cart state managed with Context and useReducer",
+      "Express API that serves meals and stores orders",
     ],
-    stack: [
-      "React.js",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "Redux",
-      "Tailwind CSS",
-      "REST APIs",
+    stack: ["React.js", "Context API", "Node.js", "Express.js", "Vite"],
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/Mohamedzaiid/ReactFoodApp",
+        kind: "code",
+      },
     ],
-    github: "https://github.com/Mohamedzaiid",
-    live: null,
-    caseStudy: true,
     featured: true,
   },
   {
     id: "quiz-app",
     title: "Quiz App",
-    type: "Side Project",
-    value: "Interactive quiz app with timer, feedback, and scoring.",
+    type: "Frontend",
+    value: "An interactive quiz with a timer, instant feedback and scoring.",
     features: [
-      "Randomized questions with built-in timer",
-      "Live score tracking + final summary",
-      "Lightweight responsive design",
+      "Timed questions that move on automatically",
+      "Instant feedback after each answer",
+      "Final summary with correct, wrong and skipped shares",
     ],
-    stack: ["React.js", "JavaScript", "CSS Modules", "Tailwind", "Vite"],
-    github: "https://github.com/Mohamedzaiid",
-    live: null,
-    caseStudy: false,
+    stack: ["React.js", "JavaScript", "CSS", "Vite"],
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/Mohamedzaiid/quiz-app-react",
+        kind: "code",
+      },
+    ],
     featured: true,
   },
   {
     id: "small-shop",
-    title: "Small-Shop",
-    type: "E-Commerce",
-    value:
-      "Lightweight e-commerce SPA focusing on frontend architecture and UX.",
+    title: "Small Shop",
+    type: "Frontend",
+    value: "A lightweight storefront focused on clean state management.",
     features: [
-      "Product listing + cart with Context API state management",
-      "Responsive design and modern UI patterns",
-      "Clear module separation and component-based architecture",
+      "Product listing and cart",
+      "Shared cart state with the Context API",
+      "Small, focused components",
     ],
-    stack: ["React.js", "Context API", "JavaScript", "CSS/Tailwind", "GitHub"],
-    github: "https://github.com/Mohamedzaiid",
-    live: null,
-    caseStudy: false,
+    stack: ["React.js", "Context API", "JavaScript", "CSS", "Vite"],
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/Mohamedzaiid/small-shop-using-contextApi",
+        kind: "code",
+      },
+    ],
     featured: false,
   },
 ];
 
 export const footerContent = {
-  tagline: "Let's build something fast, reliable, and user‑focused.",
+  tagline: "Let's build AI products that get real work done.",
 };

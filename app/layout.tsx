@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { siteMetadata } from "@/data/content";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -13,31 +14,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Mohamed Zaid | Full-Stack Developer",
-  description:
-    "Results-driven full-stack developer building scalable, high-performance web applications with React, Next.js, Node.js, and Express. Clean architecture, secure APIs, and polished UI.",
-  keywords: [
-    "Full-Stack Developer",
-    "React",
-    "Next.js",
-    "Node.js",
-    "TypeScript",
-    "Web Development",
-    "Mohamed Zaid",
-  ],
+  title: siteMetadata.title,
+  description: siteMetadata.description,
+  keywords: siteMetadata.keywords,
   authors: [{ name: "Mohamed Zaid" }],
   openGraph: {
-    title: "Mohamed Zaid | Full-Stack Developer",
-    description:
-      "Building scalable, high-performance web applications with modern technologies.",
+    title: siteMetadata.title,
+    description: siteMetadata.socialDescription,
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mohamed Zaid | Full-Stack Developer",
-    description:
-      "Building scalable, high-performance web applications with modern technologies.",
+    title: siteMetadata.title,
+    description: siteMetadata.socialDescription,
   },
   robots: {
     index: true,
