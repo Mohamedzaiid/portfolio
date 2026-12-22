@@ -99,8 +99,6 @@ export function Footer() {
             >
               {personalInfo.phone}
             </a>
-            <span className="hidden sm:block text-white/20">|</span>
-            <span className="text-text-secondary">{personalInfo.location}</span>
           </div>
 
           {/* Social links */}
