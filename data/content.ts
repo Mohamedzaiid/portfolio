@@ -354,32 +354,6 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    id: "code-generator-ai",
-    title: "Code Generator AI",
-    type: "AI Tool",
-    value:
-      "A chat app that turns a prompt into clean, formatted code with a short explanation.",
-    features: [
-      "LLM backend with prompt validation and clear error handling",
-      "Chat interface with formatted code blocks and copy to clipboard",
-      "Separate Express API and Svelte frontend",
-    ],
-    stack: ["Svelte", "Node.js", "Express.js", "OpenAI SDK", "Tailwind CSS"],
-    links: [
-      {
-        label: "Backend",
-        href: "https://github.com/Mohamedzaiid/code-generator-ai",
-        kind: "code",
-      },
-      {
-        label: "Frontend",
-        href: "https://github.com/Mohamedzaiid/code-generator-ai-frontend",
-        kind: "code",
-      },
-    ],
-    featured: true,
-  },
-  {
     id: "react-food-app",
     title: "React Food App",
     type: "Full-Stack",
