@@ -165,7 +165,7 @@ export interface ExperienceEntry {
 export const experience: ExperienceEntry[] = [
   {
     organization: "Autonomous AI Agent",
-    detail: "Founder, self-employed",
+    detail: "Self-employed",
     roles: [
       {
         title: "AI Engineer",
@@ -183,10 +183,10 @@ export const experience: ExperienceEntry[] = [
   },
   {
     organization: "AI-Powered Invoicing Platform",
-    detail: "Co-founded company",
+    detail: "Self-employed",
     roles: [
       {
-        title: "Full-Stack Engineer & Co-Founder",
+        title: "Full-Stack Engineer & Product Lead",
         period: "Jan 2025 — Present",
         bullets: [
           "Lead engineering end to end: product, architecture, backend, frontend and cloud",
@@ -297,7 +297,7 @@ export const projects: Project[] = [
     title: "AI-Powered Invoicing Platform",
     type: "AI Product",
     value:
-      "A co-founded product where one plain sentence becomes a complete invoice draft, ready for the user's approval.",
+      "A product where one plain sentence becomes a complete invoice draft, ready for the user's approval.",
     features: [
       "AI agent at the core, with the final say always left to the user",
       "Full web app: dashboard, invoices, customers and onboarding",
