@@ -69,17 +69,6 @@ export function Hero() {
         initial="hidden"
         animate="visible"
       >
-        {/* Status Badge */}
-        <motion.div variants={itemVariants} className="mb-10">
-          <span className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/3 border border-white/8 backdrop-blur-sm text-xs font-medium text-white/60 tracking-widest uppercase">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-green-400"></span>
-            </span>
-            Available for hire
-          </span>
-        </motion.div>
-
         {/* Main Title - TrueFocus Animation with Modern Gradient */}
         <motion.div variants={itemVariants} className="mb-6">
           <TrueFocus
