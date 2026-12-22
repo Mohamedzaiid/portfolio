@@ -3,7 +3,6 @@
 export const personalInfo = {
   name: "MOHAMED ZAID",
   title: "AI Engineer",
-  location: "Istanbul, Turkey",
   phone: "+905347890481",
   email: "mohamedzaid.officiall@gmail.com",
   linkedin: "https://linkedin.com/in/mohamed-zaid-7b52881b3",
@@ -158,7 +157,7 @@ export interface ExperienceRole {
 
 export interface ExperienceEntry {
   organization: string;
-  detail: string;
+  detail?: string;
   roles: ExperienceRole[];
 }
 
@@ -219,7 +218,6 @@ export const experience: ExperienceEntry[] = [
   },
   {
     organization: "Rooteplus",
-    detail: "Istanbul, Turkey",
     roles: [
       {
         title: "Full-Stack Engineer (Internship)",
