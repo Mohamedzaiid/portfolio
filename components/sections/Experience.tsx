@@ -52,11 +52,13 @@ export function Experience() {
                     {entry.organization}
                   </span>
                 </h3>
-                <p className="text-text-secondary">
-                  <span className="bg-background px-2 relative z-10">
-                    {entry.detail}
-                  </span>
-                </p>
+                {entry.detail && (
+                  <p className="text-text-secondary">
+                    <span className="bg-background px-2 relative z-10">
+                      {entry.detail}
+                    </span>
+                  </p>
+                )}
               </motion.div>
 
               {/* Roles */}
